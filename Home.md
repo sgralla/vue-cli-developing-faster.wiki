@@ -14,7 +14,7 @@ Install nodejs
 ` node --version `
 
 # Install
-` npm install -g @vue/cli
+` npm install -g @vue/cli `
 
 # Vue-Cli Commands
 
