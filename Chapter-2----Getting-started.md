@@ -1,4 +1,4 @@
-Vue-Cli Commands
+# Vue-Cli Commands
 
 ` npm install -g @vue/cli ` install vue globally with npm
 
@@ -12,7 +12,9 @@ Vue-Cli Commands
 
 ` npn run serve ` serve the app
 
+***
 
-Vue Cli UI
+
+# Vue Cli UI
  
 ` vue ui `
